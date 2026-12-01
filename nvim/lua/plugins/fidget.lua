@@ -1,13 +1,16 @@
 return {
-    'j-hui/fidget.nvim', -- nvim-lsp progress
-    branch = 'legacy',
-    event = 'VeryLazy',
+    'j-hui/fidget.nvim',
+    event = 'LspAttach',
     opts = {
-        text = {
-            done = '[✓]',
+        progress = {
+            display = {
+                done_icon = '[✓]',
+            },
         },
-        fmt = {
-            stack_upwards = false,
+        notification = {
+            view = {
+                stack_upwards = false,
+            },
         },
     },
 }
