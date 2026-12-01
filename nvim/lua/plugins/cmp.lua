@@ -11,8 +11,6 @@ return {
         'windwp/nvim-autopairs',
         'hrsh7th/cmp-path',
         'hrsh7th/cmp-cmdline',
-        'hrsh7th/vim-vsnip',
-        'hrsh7th/vim-vsnip-integ',
     },
     config = function()
         local cmp = require('cmp')

@@ -4,7 +4,6 @@ vim.o.termguicolors = true
 -- Leader key
 vim.g.mapleader = ' '
 
-vim.o.encoding = 'utf-8'
 vim.o.fileencoding = 'utf-8'
 vim.o.fencs = 'utf-8,ucs-bom,shift-jis,gb18030,gbk,gb2312,cp936'
 vim.o.hidden = true
@@ -36,15 +35,11 @@ vim.o.signcolumn = 'auto:1'
 vim.o.cmdheight = 0
 vim.opt.list = true
 vim.opt.lazyredraw = true
-vim.opt.ttyfast = true
-vim.opt.hidden = false
 -- vim.opt.listchars:append('eol:↴')
 -- vim.opt.fillchars:append { diff = '╱' }
 
 vim.o.textwidth = 80
-vim.o.smartindent = true
 vim.o.autoindent = true
-vim.o.cindent = true
 vim.o.shiftwidth = 4
 vim.o.softtabstop = 4
 vim.o.tabstop = 4

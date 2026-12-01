@@ -1,9 +1,9 @@
 return {
-    'folke/neodev.nvim',
-    event = 'VeryLazy',
-    dependencies = {
-        'neovim/nvim-lspconfig',
+    'folke/lazydev.nvim',
+    ft = 'lua',
+    opts = {
+        library = {
+            { path = '${3rd}/luv/library', words = { 'vim%.uv' } },
+        },
     },
-    ft = { 'lua' },
-    config = true,
 }
